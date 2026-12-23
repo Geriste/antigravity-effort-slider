@@ -1,0 +1,5 @@
+{
+    "cdpHost":  "127.0.0.1",
+    "cdpPort":  9229,
+    "pollIntervalMs":  2500
+}

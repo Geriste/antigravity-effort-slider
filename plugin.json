@@ -1,0 +1,7 @@
+{
+  "name": "antigravity-effort-slider",
+  "displayName": "Antigravity Effort Slider",
+  "version": "1.0.0",
+  "description": "Adds a Codex-style thinking effort quick slider inside the Model dropdown menu (between the model list and View Usage) with real bidirectional switching, customizable visuals, and zero install-directory modifications.",
+  "author": "antigravity-effort-slider contributors"
+}

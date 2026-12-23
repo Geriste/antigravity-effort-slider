@@ -1,0 +1,8 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "Effort Slider CDP Injector",
+  "description": "Injects and manages the Codex-style thinking effort slider in Antigravity's main window via localhost-only CDP.",
+  "has_web_ui": false
+}
